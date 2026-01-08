@@ -1,0 +1,730 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Set Bioaqua 6 Pasos - Rutina Coreana Completa</title>
+    <style>
+        :root {
+            --color-primary: #32b8c6;
+            --color-primary-hover: #2a9aad;
+            --color-secondary: #f5f5f5;
+            --color-text: #1a1a1a;
+            --color-text-light: #666;
+            --color-border: #e0e0e0;
+            --color-success: #4caf50;
+            --spacing-xs: 8px;
+            --spacing-sm: 16px;
+            --spacing-md: 24px;
+            --spacing-lg: 40px;
+            --spacing-xl: 60px;
+            --radius: 8px;
+            --shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 8px 24px rgba(0, 0, 0, 0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            color: var(--color-text);
+            line-height: 1.6;
+            background: #fff;
+        }
+
+        header {
+            background: white;
+            padding: var(--spacing-md) var(--spacing-md);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border-bottom: 1px solid var(--color-border);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header__logo {
+            height: 60px;
+            max-width: 200px;
+            object-fit: contain;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #32b8c6 0%, #2a9aad 100%);
+            color: white;
+            padding: var(--spacing-xl) var(--spacing-md);
+            text-align: center;
+            min-height: 600px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero__content {
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .hero__badge {
+            display: inline-block;
+            background: rgba(255, 255, 255, 0.2);
+            color: white;
+            padding: var(--spacing-xs) var(--spacing-sm);
+            border-radius: var(--radius);
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: var(--spacing-md);
+            letter-spacing: 1px;
+        }
+
+        .hero__title {
+            font-size: 48px;
+            font-weight: 700;
+            margin-bottom: var(--spacing-md);
+            line-height: 1.2;
+        }
+
+        .hero__subtitle {
+            font-size: 18px;
+            margin-bottom: var(--spacing-lg);
+            opacity: 0.95;
+            line-height: 1.6;
+        }
+
+        .hero__cta {
+            display: inline-flex;
+            gap: var(--spacing-sm);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .btn {
+            padding: 16px 32px;
+            border: none;
+            border-radius: var(--radius);
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+        }
+
+        .btn--primary {
+            background: #fff;
+            color: var(--color-primary);
+        }
+
+        .btn--primary:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .btn--outline {
+            background: transparent;
+            color: white;
+            border: 2px solid white;
+        }
+
+        .btn--outline:hover {
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .trust-text {
+            font-size: 13px;
+            opacity: 0.85;
+            margin-top: var(--spacing-md);
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 0 var(--spacing-md);
+        }
+
+        .section {
+            padding: var(--spacing-xl) var(--spacing-md);
+            border-bottom: 1px solid var(--color-border);
+        }
+
+        .section:last-child {
+            border-bottom: none;
+        }
+
+        .section__title {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: var(--spacing-lg);
+            text-align: center;
+            color: var(--color-text);
+        }
+
+        .section__subtitle {
+            font-size: 16px;
+            color: var(--color-text-light);
+            text-align: center;
+            margin-bottom: var(--spacing-lg);
+            line-height: 1.7;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--spacing-lg);
+            margin-bottom: var(--spacing-lg);
+        }
+
+        .card {
+            background: white;
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius);
+            padding: var(--spacing-md);
+            transition: all 0.3s ease;
+        }
+
+        .card:hover {
+            border-color: var(--color-primary);
+            box-shadow: var(--shadow);
+        }
+
+        .card__icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, #32b8c6 0%, #2a9aad 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+            margin-bottom: var(--spacing-sm);
+        }
+
+        .card__title {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: var(--spacing-xs);
+            color: var(--color-text);
+        }
+
+        .card__text {
+            font-size: 14px;
+            color: var(--color-text-light);
+            line-height: 1.6;
+        }
+
+        .card__image {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: var(--radius);
+            margin-bottom: var(--spacing-md);
+        }
+
+        .steps {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .step {
+            display: flex;
+            gap: var(--spacing-lg);
+            margin-bottom: var(--spacing-xl);
+            align-items: flex-start;
+        }
+
+        .step__number {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, #32b8c6 0%, #2a9aad 100%);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .step__content h3 {
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: var(--spacing-xs);
+            color: var(--color-text);
+        }
+
+        .step__content p {
+            font-size: 14px;
+            color: var(--color-text-light);
+            line-height: 1.7;
+            margin: 0;
+        }
+
+        .benefits-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: var(--spacing-md);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .benefit {
+            display: flex;
+            gap: var(--spacing-sm);
+            align-items: flex-start;
+        }
+
+        .benefit__check {
+            color: var(--color-primary);
+            font-weight: 700;
+            font-size: 20px;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+
+        .benefit__text {
+            font-size: 14px;
+            color: var(--color-text-light);
+            line-height: 1.6;
+        }
+
+        .faq {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq__item {
+            margin-bottom: var(--spacing-md);
+            border: 1px solid var(--color-border);
+            border-radius: var(--radius);
+            overflow: hidden;
+        }
+
+        .faq__header {
+            padding: var(--spacing-md);
+            background: var(--color-secondary);
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-weight: 600;
+            user-select: none;
+        }
+
+        .faq__header:hover {
+            background: #f0f0f0;
+        }
+
+        .faq__toggle {
+            color: var(--color-primary);
+            font-size: 20px;
+            transition: transform 0.3s ease;
+        }
+
+        .faq__item.active .faq__toggle {
+            transform: rotate(180deg);
+        }
+
+        .faq__content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+        }
+
+        .faq__item.active .faq__content {
+            max-height: 300px;
+        }
+
+        .faq__text {
+            padding: var(--spacing-md);
+            font-size: 14px;
+            color: var(--color-text-light);
+            line-height: 1.7;
+        }
+
+        .cta {
+            background: linear-gradient(135deg, #32b8c6 0%, #2a9aad 100%);
+            color: white;
+            text-align: center;
+            padding: var(--spacing-xl) var(--spacing-md);
+        }
+
+        .cta__title {
+            font-size: 32px;
+            font-weight: 700;
+            margin-bottom: var(--spacing-md);
+        }
+
+        .cta__text {
+            font-size: 16px;
+            margin-bottom: var(--spacing-lg);
+            opacity: 0.95;
+        }
+
+        .cta__button {
+            background: white;
+            color: var(--color-primary);
+            padding: 18px 40px;
+            font-size: 16px;
+            font-weight: 700;
+        }
+
+        .cta__button:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        footer {
+            background: #f5f5f5;
+            padding: var(--spacing-lg) var(--spacing-md);
+            text-align: center;
+            color: var(--color-text-light);
+            font-size: 13px;
+        }
+
+        footer a {
+            color: var(--color-primary);
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+
+        @media (max-width: 768px) {
+            .hero__title {
+                font-size: 32px;
+            }
+            .hero__subtitle {
+                font-size: 16px;
+            }
+            .section__title {
+                font-size: 24px;
+            }
+            .step {
+                flex-direction: column;
+                align-items: center;
+                text-align: center;
+            }
+            .step__number {
+                width: 50px;
+                height: 50px;
+                font-size: 20px;
+            }
+            .hero__cta {
+                flex-direction: column;
+                width: 100%;
+            }
+            .btn {
+                width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/b07b1d13-8b8d-4a05-99ba-35a08afd71fe" alt="Yazskin Logo" class="header__logo">
+    </header>
+
+    <section class="hero">
+        <div class="hero__content">
+            <span class="hero__badge">✨ RUTINA COMPLETA EN 6 PASOS</span>
+            <h1 class="hero__title">Piel Luminosa y Firme en 6 Pasos</h1>
+            <p class="hero__subtitle">Transforma tu rutina en un ritual coreano completo. Limpia, hidrata, reparar y combate arrugas mientras potencias la luminosidad y suavidad de tu piel.</p>
+            <div class="hero__cta">
+                <a href="https://articulo.mercadolibre.com.mx/MLM-3740967138-bioaqua-set-6-pasos-estilo-coreano-luminosidad-antiarrugas-_JM" class="btn btn--primary" target="_blank">Comprar Ahora</a>
+                <a href="#beneficios" class="btn btn--outline">Ver Beneficios</a>
+            </div>
+            <p class="trust-text">✓ Envíos a todo México | ✓ Stock limitado | ✓ Pago seguro</p>
+        </div>
+    </section>
+
+    <section class="section container" style="text-align: center;">
+        <h2 class="section__title" style="margin-bottom: var(--spacing-lg);">Mira Cómo Funciona</h2>
+        <div style="max-width: 600px; margin: 0 auto;">
+            <a href="https://www.youtube.com/watch?v=KQD-AY6FmIA" target="_blank" style="display: block; position: relative; background: #000; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-lg); aspect-ratio: 16/9; text-decoration: none;">
+                <img src="https://img.youtube.com/vi/KQD-AY6FmIA/maxresdefault.jpg" alt="Video Demo" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: rgba(255, 0, 0, 0.8); width: 80px; height: 80px; border-radius: 50%; display: flex; align-items: center; justify-content: center;">
+                    <span style="color: white; font-size: 32px;">▶</span>
+                </div>
+            </a>
+            <p style="margin-top: var(--spacing-md); color: var(--color-text-light); font-size: 14px;">Haz clic para ver el video completo en YouTube</p>
+        </div>
+    </section>
+
+    <section class="section container">
+        <h2 class="section__title">¿Qué Incluye el Set?</h2>
+        <p class="section__subtitle">6 productos que trabajan en sinergia para limpiar, hidratar, reparar y reafirmar tu piel en una rutina completa</p>
+        
+        <div class="grid">
+            <div class="card">
+                <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/be2f5b6d-df63-48cd-befa-495da69dfb1a" alt="Limpiador Facial" class="card__image">
+                <div class="card__icon">🧼</div>
+                <h3 class="card__title">Paso 1: Limpiador Camelias</h3>
+                <p class="card__text">Elimina maquillaje e impurezas sin resecar, dejando la piel fresca y lista para tratamientos posteriores.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/3039be10-eba7-4161-b52f-2fd8598700cc" alt="Tónico Colágen" class="card__image">
+                <div class="card__icon">💧</div>
+                <h3 class="card__title">Paso 2: Tónico Colágen</h3>
+                <p class="card__text">Equilibra el pH, hidrata profundamente y prepara la piel para absorber mejor los activos de los productos siguientes.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/33665e47-3a8e-4e49-b18c-d15a2ee85178" alt="Serums" class="card__image">
+                <div class="card__icon">💉</div>
+                <h3 class="card__title">Paso 3: Serums</h3>
+                <p class="card__text">Aporta hidratación intensa, suaviza líneas finas y mejora el tono de la piel para un aspecto más joven.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/6e45dad6-8e84-418c-a437-f180ccac2b2f" alt="Contorno de Ojos" class="card__image">
+                <div class="card__icon">👁️</div>
+                <h3 class="card__title">Paso 4: Contorno de Ojos</h3>
+                <p class="card__text">Aporta luminosidad a la zona ocular, reduce ojeras y prepara la piel para tratamientos posteriores.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/faf03ea1-ff48-40e4-9605-2806af243879" alt="Crema de Arroz" class="card__image">
+                <div class="card__icon">🌾</div>
+                <h3 class="card__title">Paso 5: Crema de Arroz</h3>
+                <p class="card__text">Refuerza la barrera cutánea, potencia la luminosidad natural y prepara la piel para la hidratación final.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/622fedeb-3688-4d58-b935-5ac56609982e" alt="BB Cream con Protector Solar" class="card__image">
+                <div class="card__icon">☀️</div>
+                <h3 class="card__title">Paso 6: BB Cream SPF45</h3>
+                <p class="card__text">Sella la hidratación, suaviza profundamente y protege con SPF mientras aporta cobertura y luminosidad.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section container" id="beneficios">
+        <h2 class="section__title">Resultados que Puedes Ver y Sentir</h2>
+        <p class="section__subtitle">El Set Bioaqua está diseñado para quienes buscan piel luminosa, hidratada y con menos signos de edad</p>
+
+        <div class="benefits-list">
+            <div class="benefit">
+                <div class="benefit__check">✓</div>
+                <div class="benefit__text"><strong>Luminosidad inmediata</strong> con tono más uniforme, ideal para piel apagada o con manchas leves</div>
+            </div>
+
+            <div class="benefit">
+                <div class="benefit__check">✓</div>
+                <div class="benefit__text"><strong>Hidratación profunda</strong> que mantiene la piel suave y flexible durante todo el día</div>
+            </div>
+
+            <div class="benefit">
+                <div class="benefit__check">✓</div>
+                <div class="benefit__text"><strong>Efecto antiarrugas</strong> que mejora la elasticidad y reduce la apariencia de líneas finas</div>
+            </div>
+
+            <div class="benefit">
+                <div class="benefit__check">✓</div>
+                <div class="benefit__text"><strong>Piel más lisa y refinada</strong> gracias a la limpieza y exfoliación constantes</div>
+            </div>
+
+            <div class="benefit">
+                <div class="benefit__check">✓</div>
+                <div class="benefit__text"><strong>Textura más suave</strong> desde las primeras aplicaciones notarás el cambio</div>
+            </div>
+
+            <div class="benefit">
+                <div class="benefit__check">✓</div>
+                <div class="benefit__text"><strong>Rutina fácil de seguir</strong> que facilita crear el hábito de cuidado diario</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section container">
+        <h2 class="section__title">Tu Rutina Coreana en 6 Pasos</h2>
+        <p class="section__subtitle">Sigue estos pasos día y noche para obtener los mejores resultados</p>
+
+        <div class="steps">
+            <div class="step">
+                <div class="step__number">1</div>
+                <div class="step__content">
+                    <h3>Limpiador Camelias</h3>
+                    <p>Aplica sobre el rostro húmedo, masajea suavemente durante 1-2 minutos y enjuaga con agua tibia.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step__number">2</div>
+                <div class="step__content">
+                    <h3>Tónico Colágen</h3>
+                    <p>Rocía o aplica con algodón sobre el rostro limpio. Espera a que se absorba completamente.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step__number">3</div>
+                <div class="step__content">
+                    <h3>Serums</h3>
+                    <p>Coloca 2-3 gotas en rostro y cuello, masajea suavemente hasta su completa absorción (1-2 minutos).</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step__number">4</div>
+                <div class="step__content">
+                    <h3>Contorno de Ojos</h3>
+                    <p>Aplica una pequeña cantidad alrededor del área ocular con toques suaves. Deja que se absorba completamente.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step__number">5</div>
+                <div class="step__content">
+                    <h3>Crema de Arroz</h3>
+                    <p>Aplica una pequeña cantidad en rostro y cuello para reforzar hidratación y reparación cutánea.</p>
+                </div>
+            </div>
+
+            <div class="step">
+                <div class="step__number">6</div>
+                <div class="step__content">
+                    <h3>BB Cream SPF45</h3>
+                    <p>Sella todos los pasos aplicando en rostro y cuello con suaves movimientos ascendentes. ¡Listo!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section container">
+        <h2 class="section__title">¿Ideal Para Quién?</h2>
+
+        <div class="benefits-list">
+            <div class="benefit">
+                <div class="benefit__check">→</div>
+                <div class="benefit__text">Personas que buscan una <strong>rutina completa sin complicarse</strong> con muchos productos separados</div>
+            </div>
+
+            <div class="benefit">
+                <div class="benefit__check">→</div>
+                <div class="benefit__text">Piel que necesita <strong>más hidratación, luminosidad</strong> y apoyo antiarrugas</div>
+            </div>
+
+            <div class="benefit">
+                <div class="benefit__check">→</div>
+                <div class="benefit__text">Amantes del <strong>skincare coreano</strong> que buscan un set práctico y listo para usar</div>
+            </div>
+
+            <div class="benefit">
+                <div class="benefit__check">→</div>
+                <div class="benefit__text">Aquellos con piel <strong>apagada, con signos de edad</strong> o falta de luminosidad</div>
+            </div>
+
+            <div class="benefit">
+                <div class="benefit__check">→</div>
+                <div class="benefit__text">Regalar a alguien <strong>que ama cuidarse</strong> y busca un regalo premium</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section container">
+        <h2 class="section__title">Preguntas Frecuentes</h2>
+
+        <div class="faq">
+            <div class="faq__item">
+                <div class="faq__header">
+                    ¿Cuándo veré resultados?
+                    <span class="faq__toggle">▼</span>
+                </div>
+                <div class="faq__content">
+                    <div class="faq__text">Muchas personas notan luminosidad inmediata después de la primera aplicación. Sin embargo, los resultados más significativos en hidratación, firmeza y reducción de arrugas se aprecian tras 2-4 semanas de uso consistente.</div>
+                </div>
+            </div>
+
+            <div class="faq__item">
+                <div class="faq__header">
+                    ¿Es apto para todo tipo de piel?
+                    <span class="faq__toggle">▼</span>
+                </div>
+                <div class="faq__content">
+                    <div class="faq__text">Sí, la fórmula está diseñada para adaptarse a la mayoría de tipos de piel, incluyendo piel sensible. Si tienes alergias específicas, te recomendamos revisar los ingredientes o hacer una prueba en una pequeña zona primero.</div>
+                </div>
+            </div>
+
+            <div class="faq__item">
+                <div class="faq__header">
+                    ¿Puedo usar la rutina día y noche?
+                    <span class="faq__toggle">▼</span>
+                </div>
+                <div class="faq__content">
+                    <div class="faq__text">Sí, puedes usar toda la rutina día y noche. El BB Cream es mejor solo en mañana para no obstruir poros. Los demás productos son seguros para uso diario.</div>
+                </div>
+            </div>
+
+            <div class="faq__item">
+                <div class="faq__header">
+                    ¿Cuánto dura el set?
+                    <span class="faq__toggle">▼</span>
+                </div>
+                <div class="faq__content">
+                    <div class="faq__text">Dependiendo de la cantidad de producto que uses en cada aplicación, un set completo puede durar entre 1 a 3 meses si se usa día y noche. Para alargar la vida útil, usa pequeñas cantidades de cada producto.</div>
+                </div>
+            </div>
+
+            <div class="faq__item">
+                <div class="faq__header">
+                    ¿Incluye empaque de regalo?
+                    <span class="faq__toggle">▼</span>
+                </div>
+                <div class="faq__content">
+                    <div class="faq__text">El producto viene en empaques profesionales y listos para regalar. Si necesitas un empaque especial adicional, puedes contactarnos en la página del producto de Mercado Libre.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta">
+        <h2 class="cta__title">Stock Limitado 🚨</h2>
+        <p class="cta__text">Alta demanda y poca disponibilidad. Asegura tu set hoy y empieza a ver tu piel más luminosa y suave en pocas semanas.</p>
+        <a href="https://articulo.mercadolibre.com.mx/MLM-3740967138-bioaqua-set-6-pasos-estilo-coreano-luminosidad-antiarrugas-_JM" class="btn cta__button" target="_blank">Comprar Ahora - Reserva Tu Set</a>
+    </section>
+
+    <footer>
+        <div style="margin-bottom: var(--spacing-md);">
+            <img src="https://agi-prod-file-upload-public-main-use1.s3.amazonaws.com/b07b1d13-8b8d-4a05-99ba-35a08afd71fe" alt="Yazskin Logo" class="header__logo" style="height: 50px;">
+        </div>
+        <p>© 2026 Yazskin - Skincare Premium. Todos los derechos reservados.</p>
+        <p>Venta en <a href="https://articulo.mercadolibre.com.mx/MLM-3740967138-bioaqua-set-6-pasos-estilo-coreano-luminosidad-antiarrugas-_JM" target="_blank">Mercado Libre</a></p>
+    </footer>
+
+    <script>
+        const faqItems = document.querySelectorAll('.faq__item');
+        
+        faqItems.forEach(item => {
+            const header = item.querySelector('.faq__header');
+            
+            header.addEventListener('click', () => {
+                item.classList.toggle('active');
+            });
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+    </script>
+</body>
+</html>
